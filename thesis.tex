@@ -78,6 +78,8 @@
 %\DeclareNameAlias{default}{family-given}
 \DeclareDelimFormat{namelabeldelim}{~}
 \renewcommand*{\bibfont}{\small\hfuzz=2pt\sloppy}
+% Less stretch at DOI/URL break points, so \sloppy does not space out identifiers
+\biburlbigskip=0mu plus 1mu\relax
 
 \usepackage{booktabs}
 \usepackage{xcolor}

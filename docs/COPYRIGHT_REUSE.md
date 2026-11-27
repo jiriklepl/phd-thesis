@@ -1,13 +1,14 @@
 # Copyright reuse: current status
 
 > **Short version:** six papers are ready for thesis reuse. The ICA3PP 2026
-> manuscript needs one status check after the acceptance decision.
+> manuscript has been accepted; it needs one more check once the proceedings
+> are published.
 
 ## What needs attention
 
-- [ ] **Recheck the ICA3PP paper after the decision.** The repository currently
-  describes it as submitted and under review. The thesis will be released only
-  after the decision, so this check is mandatory before submission.
+- [ ] **Recheck the ICA3PP paper once the proceedings are published.** As of
+  27 November 2026, no ICA3PP 2026 proceedings volume or chapter DOI is listed
+  (the 2025 volumes appeared in 2026). Follow step 3 below when they appear.
 
 Everything else is already reflected in `sources/full/contributions.tex`,
 `sources/shared/macros.tex`, and the PDFs in `papers/`.
@@ -17,29 +18,33 @@ Everything else is already reflected in `sources/full/contributions.tex`,
 | Status | Local paper | Reuse route | Current thesis treatment |
 |---|---|---|---|
 | Ready | `smelko2022astute.pdf` | Springer thesis-reuse permission | Full Version of Record (VoR), citation, and Springer acknowledgement |
-| Ready | `klepl2024pure.pdf` | CC BY 4.0 | Full VoR, citation, licence link, and “no changes” statement |
-| Ready | `klepl2024abstractions.pdf` | CC BY 4.0 | Full VoR, citation, DOI, licence link, and “no changes” statement |
+| Ready | `klepl2024pure.pdf` | CC BY 4.0 | Full VoR, citation, license link, and “no changes” statement |
+| Ready | `klepl2024abstractions.pdf` | CC BY 4.0 | Full VoR, citation, DOI, license link, and “no changes” statement |
 | Ready | `klepl2025layout.pdf` | Springer thesis-reuse permission | Full VoR, citation, and Springer acknowledgement |
-| Ready | `brabec2025cellato.pdf` | CC BY 4.0 | Official 2026 VoR, citation, DOI, licence link, and “no changes” statement |
+| Ready | `brabec2025cellato.pdf` | CC BY 4.0 | Official 2026 VoR, citation, DOI, license link, and “no changes” statement |
 | Ready | `brabec2025tutoring.pdf` | Springer thesis-reuse permission | Full VoR, citation, and Springer acknowledgement |
-| Check after decision | `klepl2026effect.pdf` | Pre-acceptance manuscript | Labelled “Submitted as”; no open licence; preprint notice included |
+| Check after publication | `klepl2026effect.pdf` | Pre-acceptance manuscript | Labelled “Submitted as”; citation notes acceptance; no open license; preprint notice included |
 
 ## The only time-sensitive item: ICA3PP 2026
 
 Current repository state:
 
-- the manuscript is a **pre-acceptance version**;
-- `sources/full/publications.tex` calls it **under review**;
-- `sources/full/contributions.tex` calls it **Submitted as**;
-- it has **no Creative Commons or other open licence**; and
+- the paper is **accepted, but not yet published**;
+- the included manuscript is the **pre-acceptance version**;
+- `sources/full/publications.tex` lists it as **ICA3PP**, with a note that it
+  is accepted and that the submitted manuscript is included;
+- `sources/full/contributions.tex` calls it **Submitted as**, and its citation
+  says it is accepted;
+- it has **no Creative Commons or other open license**; and
 - its contribution page says that it has not undergone peer review or
   post-submission corrections.
 
 After the decision:
 
 1. **Rejected or still under review:** keep the current preprint and wording.
-2. **Accepted but not yet published:** update the status and citation, then
-   check the signed Licence to Publish before changing the included file.
+2. **Accepted but not yet published (current state):** update the status and
+   citation, then check the signed License to Publish before changing the
+   included file.
 3. **Published:** add the actual proceedings title and DOI to the complete
    Springer acknowledgement:
 
@@ -81,8 +86,8 @@ Applies to:
 - `brabec2025cellato.pdf`
 
 CC BY 4.0 permits redistribution when the reuse gives appropriate credit,
-links to the licence, and identifies changes. The `\ccpublishedas` macro prints
-the full citation, licence link, and “Reproduced without changes.” The local
+links to the license, and identifies changes. The `\ccpublishedas` macro prints
+the full citation, license link, and “Reproduced without changes.” The local
 PDFs themselves identify these works as CC BY 4.0.
 
 Sources: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
@@ -94,11 +99,11 @@ and the [official JOT 2026 issue](https://www.jot.fm/contents/issue_2026_01.html
 ICA3PP requires original, unpublished work and prohibits simultaneous
 submission elsewhere. Its call does not prohibit preprints or theses. Springer
 Nature also permits authors to share their pre-acceptance proceedings
-manuscripts, but they must not apply a Creative Commons or other open licence.
+manuscripts, but they must not apply a Creative Commons or other open license.
 
-The current `\submittedas` treatment follows that route. It must be revisited
-after the acceptance decision because the thesis will not be released before
-then.
+The current `\submittedas` treatment follows that route. The paper has since
+been accepted, so the treatment must be revisited once the Version of Record
+is published (step 3 above).
 
 Sources: [ICA3PP 2026 Call for Papers](https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php),
 [Springer Nature book and proceedings policies](https://www.springernature.com/cn/open-science/policies/book-policies),

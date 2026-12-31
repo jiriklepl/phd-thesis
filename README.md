@@ -11,7 +11,7 @@ The dissertation studies how to optimize memory layouts and traversal orders whi
 
 | Material | Links |
 | --- | --- |
-| Full dissertation | [Main LaTeX source](thesis.tex) · [Chapters](sources/full/) |
+| Full dissertation | [Defended version (Charles University repository)](https://hdl.handle.net/20.500.11956/213604) · [Main LaTeX source](thesis.tex) · [Chapters](sources/full/) |
 | Abbreviated dissertation (autoreferát) | [Main LaTeX source](thesis-short.tex) · [Chapters](sources/short/) |
 | Abstracts | [English](abstracts/abstract-en.tex) · [Czech](abstracts/abstract-cs.tex) |
 | Defense slides | [PDF (PPSplit)](defense/Optimizing%20Memory%20Layouts%20and%20Traversal%20Orders%20in%20High-Performance%20Computing%20%28PPSplit%29.pdf) · [PowerPoint](defense/Optimizing%20Memory%20Layouts%20and%20Traversal%20Orders%20in%20High-Performance%20Computing.pptx) · [PowerPoint (PPSplit)](defense/Optimizing%20Memory%20Layouts%20and%20Traversal%20Orders%20in%20High-Performance%20Computing%20%28PPSplit%29.pptx) |
@@ -61,6 +61,7 @@ Use a TeX installation with **LuaLaTeX, Biber, and the packages used by the sour
 | `make short` | `thesis-short.pdf` |
 | `make publications` | `list-of-publications.pdf` |
 | `make resume` | `resume.pdf` |
+| `make industry-resume` | `industry-resume.pdf` |
 | `make validate` | Build and validate the full dissertation |
 | `make validate-short` | Build and validate the abbreviated dissertation |
 | `make clean` | Remove generated documents, intermediate files, and validation reports |

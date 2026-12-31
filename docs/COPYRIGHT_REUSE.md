@@ -6,9 +6,10 @@
 
 ## What needs attention
 
-- [ ] **Recheck the ICA3PP paper once the proceedings are published.** As of
-  27 November 2026, no ICA3PP 2026 proceedings volume or chapter DOI is listed
-  (the 2025 volumes appeared in 2026). Follow step 3 below when they appear.
+- [ ] **Recheck the ICA3PP paper once the proceedings are published.** The
+  conference took place on 26–28 October 2026, but as of 31 December 2026 no
+  ICA3PP 2026 proceedings volume or chapter DOI is listed (the 2025 volumes
+  appeared in 2026). Follow step 2 below when they appear.
 
 Everything else is already reflected in `sources/full/contributions.tex`,
 `sources/shared/macros.tex`, and the PDFs in `papers/`.
@@ -39,14 +40,13 @@ Current repository state:
 - its contribution page says that it has not undergone peer review or
   post-submission corrections.
 
-After the decision:
+Next steps:
 
-1. **Rejected or still under review:** keep the current preprint and wording.
-2. **Accepted but not yet published (current state):** update the status and
-   citation, then check the signed License to Publish before changing the
-   included file.
-3. **Published:** add the actual proceedings title and DOI to the complete
-   Springer acknowledgement:
+1. **Until the proceedings are published (current state):** keep the current
+   preprint and wording. Check the signed License to Publish before changing
+   the included file.
+2. **Once published:** update the status and citation, and add the actual
+   proceedings title and DOI to the complete Springer acknowledgement:
 
    > This preprint has not undergone peer review (when applicable) or any
    > post-submission improvements or corrections. The Version of Record of this
@@ -103,7 +103,7 @@ manuscripts, but they must not apply a Creative Commons or other open license.
 
 The current `\submittedas` treatment follows that route. The paper has since
 been accepted, so the treatment must be revisited once the Version of Record
-is published (step 3 above).
+is published (step 2 above).
 
 Sources: [ICA3PP 2026 Call for Papers](https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php),
 [Springer Nature book and proceedings policies](https://www.springernature.com/cn/open-science/policies/book-policies),
